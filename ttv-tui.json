@@ -1,0 +1,26 @@
+{
+    "version": "0.10.3",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/pedrosatin/ttv-tui/releases/download/v0.10.3/ttv-tui_0.10.3_windows_amd64.zip",
+            "bin": [
+                "ttv-tui.exe"
+            ],
+            "hash": "80dba8694d034666041665a684c24e585389a6e328d3caf36bed63dd8f1b53c2"
+        },
+        "arm64": {
+            "url": "https://github.com/pedrosatin/ttv-tui/releases/download/v0.10.3/ttv-tui_0.10.3_windows_arm64.zip",
+            "bin": [
+                "ttv-tui.exe"
+            ],
+            "hash": "31ef6015dbdc4908de4476cdfa69fc6ecf31261ed462cb3816a97e00c776d91f"
+        }
+    },
+    "homepage": "https://github.com/pedrosatin/ttv-tui",
+    "license": "MIT",
+    "description": "Terminal UI for Twitch",
+    "depends": [
+        "extras/mpv",
+        "extras/streamlink"
+    ]
+}
