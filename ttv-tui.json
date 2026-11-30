@@ -1,19 +1,19 @@
 {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pedrosatin/ttv-tui/releases/download/v0.11.0/ttv-tui_0.11.0_windows_amd64.zip",
+            "url": "https://github.com/pedrosatin/ttv-tui/releases/download/v0.12.0/ttv-tui_0.12.0_windows_amd64.zip",
             "bin": [
                 "ttv-tui.exe"
             ],
-            "hash": "4b5876c9e483f0c6dbf04183769a572d52c03dabc100edcdc1ee8e72df6e245d"
+            "hash": "286edbff51cca154864cc6cc366b0023f06fca17965a9418d2d214e884c43a1b"
         },
         "arm64": {
-            "url": "https://github.com/pedrosatin/ttv-tui/releases/download/v0.11.0/ttv-tui_0.11.0_windows_arm64.zip",
+            "url": "https://github.com/pedrosatin/ttv-tui/releases/download/v0.12.0/ttv-tui_0.12.0_windows_arm64.zip",
             "bin": [
                 "ttv-tui.exe"
             ],
-            "hash": "06c38bb107f4665a150874462db37873c562cb4698845eff64f228fa2adc6564"
+            "hash": "c85d75c52b918ea9595137fc960bbe85effd7b6e091b64a7d2bbb213e73c0067"
         }
     },
     "homepage": "https://github.com/pedrosatin/ttv-tui",
